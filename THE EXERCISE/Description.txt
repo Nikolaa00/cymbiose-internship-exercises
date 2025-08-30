@@ -1,0 +1,47 @@
+This task is designed to help us evaluate your current skills.
+
+You are required to build a small project using Next.js and TypeScript.
+
+Requirements
+
+Pages
+
+Implement two pages (check the attached images)
+
+Dashboard (static page)
+
+Sessions (page with mocked data, pagination, and working filters)
+
+Both pages should be accessible via a menu.
+
+Mocked Data
+
+You may use Faker.js to generate mock data, or mock the data in any way you prefer.
+
+Styling
+
+You are free to use any library for styled components.
+
+Dashboard Page
+
+Should be a static page.
+
+Try to make the page look similar to the provided screenshot.
+
+Sessions Page
+
+Should display mocked data.
+
+Must include pagination and filtering functionality.
+
+Build & Run
+
+Ensure the project builds successfully and runs without issues.
+
+Delivery
+
+You have 2 days to complete the task after receiving these instructions.
+
+Push your code to GitHub and share the repository link with us.
+
+✅ Thank you for your interest, and good luck!
